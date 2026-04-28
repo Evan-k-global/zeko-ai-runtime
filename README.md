@@ -8,9 +8,7 @@ The core idea was inspired by public AI protocol work like OpenGradient, but we 
 2. Membership-first lane routing with off-box failover instead of a monolithic coordinator trust boundary.
 3. Faster credits and receipt settlement UX by pushing heavier proof work into checkpoint and background paths.
 
-We reverse-engineered leading AI protocol primitives, then rebuilt the useful parts as original Zeko-native infrastructure with faster credits UX, stronger operator isolation, sealed private inputs, and a cleaner trust boundary.
-
-This project is independent and not affiliated with, endorsed by, or released by OpenGradient or Vanna Laboratories, Inc.
+We reverse-engineered leading AI protocol primitives, then rebuilt the useful parts as original Zeko-native infrastructure with faster credits UX, stronger operator isolation, sealed private inputs, and a cleaner trust boundary. This project is not affiliated with OpenGradient.
 
 What it includes:
 
